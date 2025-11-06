@@ -51,7 +51,7 @@ On command line, type in the following commands:
         cd YiiPath\framework                  (Windows)
 
         $ ./yiic webapp ../testdrive          (Linux)
-        yiic webapp ..\testdrive              (Windows)
+        yiic webapp ..\testdrive              (Windows)//okkkkklll[[[l[l[l[l
 
 The new Yii application will be created at "YiiPath/testdrive".
 You can access it with the following URL:
